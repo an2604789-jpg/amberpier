@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AMBERPIER — Coastal Harbor &amp; Artisan Market Tycoon</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23241b15'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f0b83a'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="top-strip" aria-label="Harbor Telemetry">
+        <div class="strip-brand">
+          <span class="brand-crest" aria-hidden="true">&#9875;</span>
+          <span class="brand-name">AMBERPIER</span>
+        </div>
+
+        <div id="cash-pill" class="metric-pill cash-pill">
+          <span class="pill-label">CASH</span>
+          <strong id="hud-cash">$620</strong>
+          <span id="hud-delta" class="delta-badge pos">+$0</span>
+        </div>
+
+        <div class="metric-pill time-pill">
+          <div class="time-top">
+            <strong id="hud-date">M1 · D1</strong>
+            <span id="hud-regime" class="regime-badge">CLEAR HARBOR</span>
+          </div>
+          <div class="day-track">
+            <div id="hud-day-fill" class="day-fill"></div>
+          </div>
+        </div>
+
+        <div class="speed-group" role="group" aria-label="Simulation Speed">
+          <button class="spd-btn" data-speed="0" title="Pause (Space)">&#9208;</button>
+          <button class="spd-btn active" data-speed="1" title="Normal Speed">1&times;</button>
+          <button class="spd-btn" data-speed="2" title="Fast Speed">2&times;</button>
+          <button class="spd-btn" data-speed="3" title="Turbo Speed">3&times;</button>
+        </div>
+
+        <div id="stock-strip" class="stock-strip" aria-label="Wholesale Stock"></div>
+
+        <div class="metric-pill rep-pill" title="Pier Reputation">
+          <span class="rep-star">&#9733;</span>
+          <strong id="hud-rep">64</strong>
+        </div>
+
+        <div class="nav-group">
+          <button id="btn-crew" class="nav-btn" type="button">Crew <kbd>S</kbd></button>
+          <button id="btn-profit" class="nav-btn" type="button">Profit <kbd>P</kbd></button>
+          <button id="btn-mute" class="nav-btn icon-only" type="button" title="Toggle Audio (M)">&#128266;</button>
+        </div>
+      </header>
+
+      <main id="stage-wrap">
+        <canvas id="pier-canvas" width="1280" height="720"></canvas>
+
+        <aside id="ledger-card" class="floating-card ledger-card" aria-label="Live Ledger">
+          <div class="card-head">
+            <span class="card-title">LIVE LEDGER</span>
+            <span id="ledger-today" class="ledger-net pos">Today +$0</span>
+          </div>
+          <ul id="ledger-list" class="ledger-list"></ul>
+          <div id="forecast-chip" class="forecast-chip"></div>
+        </aside>
+
+        <aside id="inspector-card" class="floating-card inspector-card hidden" aria-label="Stall Inspector"></aside>
+
+        <div id="toast-banner" class="toast-banner hidden"></div>
+      </main>
+
+      <footer id="build-bar" aria-label="Build Blueprints"></footer>
+
+      <div id="title-overlay" class="modal-backdrop hidden"></div>
+      <div id="crew-modal" class="modal-backdrop hidden"></div>
+      <div id="profit-modal" class="modal-backdrop hidden"></div>
+      <div id="end-overlay" class="modal-backdrop hidden"></div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
