@@ -235,7 +235,6 @@ export function stepCustomers(state, dt) {
     const spec = BUILDINGS[b.type];
     if (!spec.serviceBuilding) continue;
 
-    // 清理失效队列成员
     b.queue = b.queue.filter((gid) => state.customers.some((c) => c.id === gid && c.state === 'queueing'));
 
     if (!b.serving && b.queue.length > 0) {

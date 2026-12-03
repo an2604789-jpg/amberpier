@@ -250,7 +250,7 @@ function drawPierDeck(ctx, time) {
       ctx.stroke();
     }
 
-    // 原木小圆桌与中心遮阳伞立柱
+    // 原木小圆桌与中心装饰
     ctx.fillStyle = '#f8eed9';
     ctx.beginPath();
     ctx.arc(table.x, table.y, 9.5, 0, Math.PI * 2);
@@ -405,7 +405,6 @@ function drawEmptySlot(ctx, plot, state, time) {
 }
 
 function drawRoasteryBuilding(ctx, x, y, level) {
-  // 底座与露台
   ctx.fillStyle = '#f2e6cf';
   ctx.strokeStyle = PALETTE.ink;
   ctx.lineWidth = 2.4;
@@ -413,21 +412,18 @@ function drawRoasteryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 条纹遮阳棚
   for (let i = 0; i < 5; i += 1) {
     ctx.fillStyle = i % 2 === 0 ? '#d9583b' : '#fbf6eb';
     ctx.fillRect(x - 48 + i * 19.2, y + 12, 19.2, 14);
   }
   ctx.strokeRect(x - 48, y + 12, 96, 14);
 
-  // 铜色屋顶穹顶
   ctx.fillStyle = '#c85a32';
   ctx.beginPath();
   ctx.roundRect(x - 44, y - 34, 88, 32, 10);
   ctx.fill();
   ctx.stroke();
 
-  // 咖啡烘豆铜壶与烟囱
   ctx.fillStyle = '#e59a3c';
   ctx.beginPath();
   ctx.arc(x - 8, y - 20, 15, 0, Math.PI * 2);
@@ -459,13 +455,11 @@ function drawCreameryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 冷柜窗口
   ctx.fillStyle = '#8ee0ec';
   roundRectPath(ctx, x - 36, y + 10, 72, 14, 4);
   ctx.fill();
   ctx.stroke();
 
-  // 钴蓝贝壳扇形穹顶
   ctx.fillStyle = '#2b6ca3';
   ctx.beginPath();
   ctx.ellipse(x, y - 16, 44, 24, 0, Math.PI, Math.PI * 2);
@@ -473,7 +467,6 @@ function drawCreameryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 标志性冰淇淋旋转屋顶雕塑
   ctx.fillStyle = '#ff9eb5';
   ctx.beginPath();
   ctx.arc(x, y - 34, 12, 0, Math.PI * 2);
@@ -498,7 +491,6 @@ function drawCreameryBuilding(ctx, x, y, level) {
 }
 
 function drawBakeryBuilding(ctx, x, y, level) {
-  // 红砖主屋
   ctx.fillStyle = '#b95534';
   ctx.strokeStyle = PALETTE.ink;
   ctx.lineWidth = 2.4;
@@ -506,7 +498,6 @@ function drawBakeryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 人字形屋脊瓦片
   ctx.fillStyle = '#e28839';
   ctx.beginPath();
   ctx.moveTo(x - 56, y - 16);
@@ -516,7 +507,6 @@ function drawBakeryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 发光弧形窑炉门
   ctx.fillStyle = '#ffb83c';
   ctx.beginPath();
   ctx.arc(x, y + 18, 15, Math.PI, Math.PI * 2);
@@ -526,7 +516,6 @@ function drawBakeryBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 砖石烟囱
   ctx.fillStyle = '#8b3e28';
   ctx.fillRect(x + 20, y - 48, 12, 20);
   ctx.strokeRect(x + 20, y - 48, 12, 20);
@@ -545,7 +534,6 @@ function drawBakeryBuilding(ctx, x, y, level) {
 }
 
 function drawTeahouseBuilding(ctx, x, y, level) {
-  // 翡翠铁艺玻璃温室
   ctx.fillStyle = '#1e7356';
   ctx.strokeStyle = PALETTE.ink;
   ctx.lineWidth = 2.4;
@@ -553,13 +541,11 @@ function drawTeahouseBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 半透明亮青玻璃穹顶
   ctx.fillStyle = '#bcefe1';
   roundRectPath(ctx, x - 44, y - 34, 88, 42, 14);
   ctx.fill();
   ctx.stroke();
 
-  // 玻璃窗格肋条与室内盆栽
   ctx.strokeStyle = '#1b5f47';
   ctx.lineWidth = 2;
   for (const gx of [-22, 0, 22]) {
@@ -592,7 +578,6 @@ function drawTeahouseBuilding(ctx, x, y, level) {
 }
 
 function drawBistroBuilding(ctx, x, y, level) {
-  // 深雪松木与黄铜豪华餐厅
   ctx.fillStyle = '#5a3a2c';
   ctx.strokeStyle = PALETTE.ink;
   ctx.lineWidth = 2.4;
@@ -600,20 +585,17 @@ function drawBistroBuilding(ctx, x, y, level) {
   ctx.fill();
   ctx.stroke();
 
-  // 双铜烟囱
   ctx.fillStyle = '#c88b3a';
   ctx.fillRect(x - 28, y - 48, 10, 22);
   ctx.strokeRect(x - 28, y - 48, 10, 22);
   ctx.fillRect(x + 18, y - 48, 10, 22);
   ctx.strokeRect(x + 18, y - 48, 10, 22);
 
-  // 暖橙露台雨棚
   ctx.fillStyle = '#e09f3e';
   roundRectPath(ctx, x - 48, y + 8, 96, 18, 4);
   ctx.fill();
   ctx.stroke();
 
-  // 暖黄灯光落地窗
   ctx.fillStyle = '#ffe18a';
   roundRectPath(ctx, x - 36, y - 14, 28, 16, 3);
   ctx.fill();
@@ -636,14 +618,12 @@ function drawBistroBuilding(ctx, x, y, level) {
 }
 
 function drawGazeboBuilding(ctx, x, y, level, time) {
-  // 协同增益范围光环
   const auraR = 66 + Math.sin(time * 2.5) * 4;
   ctx.fillStyle = 'rgba(255, 212, 74, 0.16)';
   ctx.beginPath();
   ctx.arc(x, y, auraR, 0, Math.PI * 2);
   ctx.fill();
 
-  // 六边形石台与黄铜顶篷
   ctx.fillStyle = '#f2e5ca';
   ctx.strokeStyle = PALETTE.ink;
   ctx.lineWidth = 2.4;
@@ -659,7 +639,6 @@ function drawGazeboBuilding(ctx, x, y, level, time) {
   ctx.fill();
   ctx.stroke();
 
-  // 八角金色凉亭穹顶
   ctx.fillStyle = '#e5a432';
   ctx.beginPath();
   ctx.moveTo(x - 42, y - 6);
@@ -668,7 +647,6 @@ function drawGazeboBuilding(ctx, x, y, level, time) {
   ctx.fill();
   ctx.stroke();
 
-  // 亭顶铜尖与垂挂彩灯
   ctx.fillStyle = '#fff5c0';
   ctx.beginPath();
   ctx.arc(x, y - 38, 6, 0, Math.PI * 2);
@@ -692,7 +670,6 @@ function drawBuildingBadgeOverlay(ctx, plot, state) {
   const x = plot.x;
   const y = plot.y;
 
-  // 左上角等级标签
   ctx.fillStyle = PALETTE.ink;
   roundRectPath(ctx, x - 64, y - 48, 28, 19, 6);
   ctx.fill();
@@ -702,7 +679,6 @@ function drawBuildingBadgeOverlay(ctx, plot, state) {
   ctx.textBaseline = 'middle';
   ctx.fillText(`L${b.level}`, x - 50, y - 38.5);
 
-  // 右上角售价或光环标签
   const tagText = spec.serviceBuilding ? `$${b.price}` : '+AURA';
   ctx.fillStyle = spec.serviceBuilding ? PALETTE.parchment : '#fff1bf';
   ctx.strokeStyle = PALETTE.ink;
@@ -714,7 +690,6 @@ function drawBuildingBadgeOverlay(ctx, plot, state) {
   ctx.font = '800 11px "Segoe UI", system-ui, sans-serif';
   ctx.fillText(tagText, x + 44, y - 38.5);
 
-  // 右侧若存在员工指派，绘制小徽章
   if (b.staffId) {
     const staff = state.staff.find((s) => s.id === b.staffId);
     if (staff) {
@@ -728,7 +703,6 @@ function drawBuildingBadgeOverlay(ctx, plot, state) {
     }
   }
 
-  // 缺货警示徽章
   if (spec.serviceBuilding && !hasInputsForBuilding(state.stock, b.type)) {
     ctx.fillStyle = PALETTE.crimson;
     ctx.strokeStyle = '#ffffff';
@@ -760,7 +734,6 @@ function drawPlotSlot(ctx, plot, state, time) {
   const isSelected = state.selectedPlotId === plot.id;
   const isHovered = state.hoveredPlotId === plot.id;
 
-  // 底座阴影与选中高亮框
   if (isSelected || isHovered) {
     ctx.strokeStyle = isSelected ? '#ffd24a' : '#ffffff';
     ctx.lineWidth = isSelected ? 3.5 : 2.2;

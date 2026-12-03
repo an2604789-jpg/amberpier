@@ -8,7 +8,7 @@
 
 ## Core Tycoon Loop
 
-1. **Choose a Starting Charter**: Launch with **Harbor Revival** (`$620` + starter Roastery), **Sunburst Rush** (`$850` + higher stakes), or **Master Pier** (`$480` clean slate).
+1. **Choose a Starting Charter**: Launch with **Harbor Revival** (`$620` + starter Roastery), **Sunburst Rush** (`$860` + higher stakes), or **Master Pier** (`$500` clean slate).
 2. **Build & Place Synergies (`4 × 3` Pier Grid)**: Place 6 distinct buildings across **Waterfront Prime (`+15%` demand)** and **Central Promenade Hub** slots:
    - **Roastery** (`$180`) — Copper-dome coffee stall (`Beans`)
    - **Creamery** (`$240`) — Cobalt coastal gelato dome (`Dairy`)
@@ -26,7 +26,7 @@
 | Click Build Card / `1`–`6` | Select building tool |
 | Click Pier Slot | Build on empty slot or open Stall Inspector |
 | Right-Click / `Esc` | Clear active tool or close modal |
-| `S` | Open / close Staff & Guest Pulse view |
+| `S` | Open / close Crew & Guest Pulse view |
 | `P` | Open / close Profit & Loss ledger |
 | `Space` | Pause / resume simulation |
 | `L` | Toggle floating Live Ledger |
